@@ -4,7 +4,7 @@
 
 ## Procédure de mise en service
 1. Cloner le repo
-2. git checkout developp
+2. git checkout develop (ou git switch develop)
 3. Créer la base de données avec le script newDB.sql se trouvant à la racine du projet
 4. Copierles fichiers ScriptDB.ps1, createsecurepass.ps1, password.txt dans votre dossier local "C:\ProjetWeb"
 5. Dans PhpStorm, ajouter une nouvelle run configuration, utiliser PHP Built-in Web Server

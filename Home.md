@@ -11,6 +11,7 @@ Solution testée sur le serveur | X
 Résultat du test s'affiche<br>sur la page Problème | 
 Page login | X
 Page profile | X
+Possibilité aux utilisateurs<br> de proposer un nouveau problème | 
 
 ## Problèmes restants
 

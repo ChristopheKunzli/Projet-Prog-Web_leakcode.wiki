@@ -14,7 +14,8 @@ Page profile | X
 Possibilité aux utilisateurs<br> de proposer un nouveau problème | 
 
 ## Problèmes restants
-
+* La présence de charactères spéciaux cause des plantages
+* Il n'y a pas de sécurité empêchant l'utilisateur de soumettre du code dangereux pour notre serveur
 
 ## Procédure de mise en service
 1. Cloner le repo

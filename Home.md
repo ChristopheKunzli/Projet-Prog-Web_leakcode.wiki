@@ -1,6 +1,19 @@
 ## Fonctionnalités
 
+Fonctionnalité | Implémentée?
+---|:---:
+Page Home | X 
+Page Problèmes | X
+Page Problème | X
+Champs texte pour écrire<br>du code | X
+Soumettre une solution | X
+Solution testée sur le serveur | X
+Résultat du test s'affiche<br>sur la page Problème | 
+Page login | X
+Page profile | X
+
 ## Problèmes restants
+
 
 ## Procédure de mise en service
 1. Cloner le repo

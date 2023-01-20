@@ -29,11 +29,11 @@ Les utilisateurs peuvent proposer<br> des nouveaux problèmes |
 
 
 ## Conclusion
-Conclusion commune: <br>
+### Conclusion commune: <br>
 C'est un très bon projet qui a été motivant pour nous, l'aspect de jongler entre du Powershell et PHP. ça nous fait nous poser un large panel de question, qui allait de l'encodage des donnée jusqu'à l'appel de fonction dans une page donnée, voir la compilation de code source. 
 C'était un vrai plaisir d'avoir une génération dynamique des pages web en fonction des entrée de notre db. <br>
 Sur une plus négative nous avons mal estimé le temps nécessaire à implémenter certaines fonctionnalités ainsi que la charge administrative de ce genre de projet. Une expérience qui je suis sûr sera formatrice pour un TPI en développement. On comprend aussi le nécessité d'une planification, c'est très probablement une des raisons qui a rendu complexe l'implémentation de notre dernière feature. <br>
-Conclusion Pablo:<br>
+### Conclusion Pablo:<br>
 C'est toujours un plaisir de travailler avec Christophe. 
 
 

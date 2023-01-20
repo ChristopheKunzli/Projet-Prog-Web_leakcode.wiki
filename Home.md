@@ -8,7 +8,7 @@ Page Problème | X
 Champs texte pour écrire<br>du code | X
 Soumettre une solution | X
 Solution testée sur le serveur | X
-Résultat du test s'affiche<br>sur la page Problème | 
+Résultat du test s'affiche<br>sur la page Problème | X
 Page login | X
 Page profile | X
 Possibilité aux utilisateurs<br> de proposer un nouveau problème | 

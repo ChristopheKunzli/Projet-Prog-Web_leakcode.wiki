@@ -10,6 +10,7 @@ Soumettre une solution | X
 Solution testée sur le serveur | X
 Résultat du test s'affiche<br>sur la page Problème | X
 Page login | X
+Page signin | X
 Page profile | X
 Les utilisateurs peuvent proposer<br> des nouveaux problèmes | 
 

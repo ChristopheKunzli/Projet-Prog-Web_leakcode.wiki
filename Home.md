@@ -28,5 +28,19 @@ Les utilisateurs peuvent proposer<br> des nouveaux problèmes |
 
 
 ## Conclusion
+Conclusion commune: 
+C'est un très bon projet qui a été motivant pour nous, l'aspect de jongler entre du Powershell et PHP. ça nous fait nous poser un large panel de question, qui allait de l'encodage des donnée jusqu'à l'appel de fonction dans une page donnée, voir la compilation de code source. 
+c'était un vrai plaisir d'avoir une génération dynamique des pages web en fonction des entrée de notre db. 
+Sur une plus négative nous avons mal estimer le temps nécessaire à implémenter certaine fonctionnalité ainsi que la charge administrative de ce genre de projet. Une expérience qui je suis sur sera formatrice pour un Tpi en développement. On comprend aussi le nécessité d'un planification c'est très probablement une des raisons qui a rendu complexe l'implémentation de notre dernière feature. 
+Conclusion Pablo:
+c'est toujours un plaisir de travailler avec Christophe. 
+
 
 ## Annexe
+### Source
+www.w3schools.com
+https://stackoverflow.com/
+https://getbootstrap.com/
+ITC 151 de Mr Benzonana
+### Inspiration
+https://leetcode.com

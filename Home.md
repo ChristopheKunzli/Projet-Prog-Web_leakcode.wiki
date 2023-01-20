@@ -11,7 +11,7 @@ Solution testée sur le serveur | X
 Résultat du test s'affiche<br>sur la page Problème | X
 Page login | X
 Page profile | X
-Possibilité aux utilisateurs<br> de proposer un nouveau problème | 
+Les utilisateurs peuvent proposer<br> des nouveaux problèmes | 
 
 ## Problèmes restants
 * La présence de charactères spéciaux dans le code soumis peut causer des plantages

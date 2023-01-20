@@ -38,10 +38,11 @@ C'est toujours un plaisir de travailler avec Christophe.
 
 
 ## Annexe
-### Source
+### Inspiration pour le projet
+https://leetcode.com
+
+### Sources
 www.w3schools.com <br>
 https://stackoverflow.com/ <br>
 https://getbootstrap.com/ <br>
-ITC 151 de Mr Benzonana
-### Inspiration
-https://leetcode.com
+ICT 151 de Mr Benzonana 

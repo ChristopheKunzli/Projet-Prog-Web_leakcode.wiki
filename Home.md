@@ -20,7 +20,7 @@ Les utilisateurs peuvent proposer<br> des nouveaux problèmes |
 * Il n'y a pas de sécurité empêchant l'utilisateur de soumettre du code dangereux pour notre serveur
 * Il si aucun des champs du login ne sont rempli il y a un petit bug
 * Sur la page profile il y a quelque souci sur des données à double
-* 
+* La charte du Moodboard n'as été respecté partout
 
 ## Procédure de mise en service
 1. Cloner le repo

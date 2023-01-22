@@ -12,20 +12,25 @@ Résultat du test s'affiche<br>sur la page Problème | X
 Page login | X
 Page signin | X
 Page profile | X
+previent si le joueur à reussi | X
 Les utilisateurs peuvent proposer<br> des nouveaux problèmes | 
 
 ## Problèmes restants
 * La présence de charactères spéciaux dans le code soumis peut causer des plantages
 * Il n'y a pas de sécurité empêchant l'utilisateur de soumettre du code dangereux pour notre serveur
+* Il si aucun des champs du login ne sont rempli il y a un petit bug
+* Sur la page profile il y a quelque souci sur des données à double
+* 
 
 ## Procédure de mise en service
 1. Cloner le repo
 2. git checkout develop (ou git switch develop)
 3. Créer la base de données avec le script newDB.sql se trouvant à la racine du projet
 4. Copierles fichiers ScriptDB.ps1, createsecurepass.ps1, password.txt dans votre dossier local "C:\ProjetWeb"
-5. Dans PhpStorm, ajouter une nouvelle run configuration, utiliser PHP Built-in Web Server
-6. Lancer la nouvelle configuration
-7. Ouvrir un browser à l'addresse "http://localhost:80/" (80 est le port par défaut et peut être changé dans la run configuration)
+5. Set la police d'execution de Powershell a unrestrited
+6. Dans PhpStorm, ajouter une nouvelle run configuration, utiliser PHP Built-in Web Server
+7. Lancer la nouvelle configuration
+8. Ouvrir un browser à l'addresse "http://localhost:80/" (80 est le port par défaut et peut être changé dans la run configuration)
 
 
 ## Conclusion
